@@ -1,0 +1,1 @@
+* [Check List для чтения статей по анализу данных](https://docs.google.com/document/d/1koRW0_6nmwOlDpzcYcGFx6PCQ1LEdf2E9H5yBDxG7UU/edit)
